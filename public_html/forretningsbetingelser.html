@@ -79,6 +79,25 @@ textarea.fld{height:auto;min-height:130px;padding:14px 16px;resize:vertical;line
 @media (max-width:900px){.nav-links{display:flex!important;padding:4px!important}.nav-links a{padding:0 12px!important;height:36px!important}}
 @media (max-width:420px){.nav-links a:first-child{display:none!important}}
 
+.doc{color:#111;font-size:16px;line-height:1.65}
+.doc a{color:#111;text-decoration:underline;text-underline-offset:3px}
+.doc-h1{margin:0;font-weight:700;font-size:clamp(30px,4vw,40px);line-height:1.1;letter-spacing:-0.03em;color:#111}
+.doc-meta{margin:14px 0 0;font-size:15px;line-height:1.55;color:#111}
+.doc-pdf{margin:10px 0 0;font-size:14px}
+.doc-sec{display:grid;grid-template-columns:56px 1fr;margin:40px 0 10px;font-weight:700;font-size:17px;line-height:1.35;letter-spacing:0;color:#111}
+.doc-p{display:grid;grid-template-columns:56px 1fr;margin:0 0 12px}
+.doc-p p{margin:0}
+.doc-p .n{letter-spacing:0}
+.doc-sub{grid-template-columns:56px 32px 1fr;margin-bottom:8px}
+.doc-sub::before{content:""}
+.doc-sub .n{grid-column:2}
+.doc-sub p{grid-column:3}
+.doc-tbl{overflow-x:auto;margin:6px 0 18px 56px}
+.doc table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid #c9cdd0}
+.doc th{font-weight:700;border-bottom:1px solid #111}
+.doc-bilag{margin-top:64px;padding-top:52px;border-top:1px solid #111}
+@media (max-width:600px){.doc-sec,.doc-p{grid-template-columns:42px 1fr}.doc-sub{grid-template-columns:42px 26px 1fr}.doc-tbl{margin-left:0}}
 </style>
 </head>
 <body>
@@ -96,117 +115,120 @@ textarea.fld{height:auto;min-height:130px;padding:14px 16px;resize:vertical;line
 </header>
 
 <main style="max-width: 1320px; margin: 0 auto; padding: clamp(24px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(80px, 9vw, 130px)">
-<article class="legal" style="max-width: 816px; margin: 0 auto; border-radius: 36px; background: linear-gradient(180deg, #FFFFFF, #F9FBFB); box-shadow: var(--sh-3), var(--hl); padding: clamp(28px, 6vw, 48px); font-size: 17px; line-height: 1.7; color: #26353D">
-<h1 style="margin: 0; font-weight: 600; font-size: clamp(40px, 5vw, 60px); line-height: 1.0; letter-spacing: -0.045em; color: var(--ink)">Forretningsbetingelser</h1>
-<p style="margin: 18px 0 0; font-size: 15px; color: #5B6970">Helbo Regnskab ApS · CVR 45320480 · Version 3 · gælder fra 1. januar 2027</p>
-<p style="margin: 6px 0 0; font-size: 15px"><a href="/forretningsbetingelser.pdf" download>Hent som PDF</a></p>
-<h2>1. Anvendelse</h2>
-<p>Betingelserne gælder for alle ydelser fra Helbo Regnskab ApS ("vi") til kunden ("du"), medmindre andet er aftalt skriftligt. Er der uoverensstemmelse mellem betingelserne og din opgavebekræftelse, gælder opgavebekræftelsen. Vi leverer ydelser til erhvervsdrivende, foreninger og privatpersoner.</p>
-<p><strong>Er du privatperson,</strong> gælder betingelserne kun, i det omfang de ikke strider mod ufravigelige regler i forbrugerlovgivningen. Det betyder blandt andet:</p>
-<ul><li>Priser i dit tilbud oplyses inkl. moms.</li>
-<li>Indgår du aftalen online, på mail eller telefon, har du 14 dages fortrydelsesret efter forbrugeraftaleloven. Beder du os gå i gang, før fristen er udløbet, og fortryder du derefter, betaler du for det arbejde, der allerede er udført.</li>
-<li>Begrænsningerne i punkt 9 og reglen om værneting i punkt 12 gælder ikke, hvor loven giver dig bedre rettigheder.
-</li></ul>
-<p>Når du accepterer et tilbud eller en samarbejdsaftale fra os, bekræfter du samtidig, at du har modtaget og accepteret disse betingelser, herunder gebyret for kundekendskab i punkt 5 og databehandleraftalen i bilag 1.</p>
-<h2>2. Ydelserne</h2>
-<p>Omfanget af opgaven står i din opgavebekræftelse. Det er typisk løbende bogføring, bankafstemning, moms, løn, afstemning af skattekontoen, årsrapport og skatteregnskab.</p>
-<p>En løbende aftale omfatter et kvartalsvist opfølgningsmøde på op til 30 minutter online eller på telefon, hvor vi gennemgår dit regnskab sammen, og løbende kommunikation på telefon og mail om din bogføring. Længere eller fysiske møder og større rådgivningsopgaver afregnes efter punkt 4.</p>
-<p>Vi er bogholdere. Vi udfører ikke revision og afgiver ikke erklæringer med sikkerhed (revisorerklæringer). Har du brug for det, henviser vi dig til en revisor.</p>
-<p>Vi kan bruge underleverandører, fx andre bogholdere, til dele af opgaven. De er underlagt samme fortrolighed som os, og vi står inde for deres arbejde.</p>
-<p>Vi bruger digitale værktøjer, herunder AI-værktøjer, i arbejdet. Alt arbejde kontrolleres af os, og vi står inde for resultatet.</p>
-<h2>3. Dit ansvar</h2>
-<ul><li>Du har ansvaret for virksomhedens bogføring, regnskab og indberetninger, også når opgaverne er overladt til os. Du godkender momsangivelser, årsrapporter og skatteregnskaber, før de indberettes.</li>
-<li>Du sørger for, at bilag og oplysninger er korrekte og fuldstændige og kommer til tiden:
-<ul><li>løbende bilag senest den 10. i måneden efter</li>
-<li>materiale til årsafslutningen senest 2 måneder efter regnskabsårets udløb
-</li></ul></li>
-<li>Du giver os de adgange, opgaven kræver, fx til dit regnskabsprogram, læseadgang til banken og rettigheder i MitID Erhverv og TastSelv Erhverv.</li>
-<li>Du giver os besked, når noget ændrer sig, fx nye ansatte, nye aktiviteter, lån eller ændrede ejerforhold.
-</li></ul>
-<p>Kommer materialet for sent, gør vi vores bedste for at nå fristen, men vi kan ikke garantere det. Ekstra arbejde, der skyldes forsinket eller mangelfuldt materiale, afregnes efter punkt 4.</p>
-<h2>4. Priser</h2>
-<ul><li>En løbende aftale har en fast månedlig pris. Den fastsættes ud fra et tidsestimat efter opstartsgennemgangen og står i opgavebekræftelsen.</li>
-<li>Årsafslutningen har en fast pris pr. år. Prisen fastsættes ud fra opgavens omfang, fx antal posteringer, selskaber og særlige forhold, og står i opgavebekræftelsen. Prisen omfatter indberetning til Erhvervsstyrelsen og SKAT som beskrevet i opgavebekræftelsen.</li>
-<li>Opstartsgennemgangen faktureres som et engangsbeløb.</li>
-<li>Gebyret for kundekendskab (KYC) fremgår af punkt 5.</li>
-<li>Arbejde uden for aftalen, fx oprydning, bagudbogføring, rådgivning og sager med SKAT, afregnes efter medgået tid til den gældende timepris, som i dag er 800 kr. ekskl. moms. Du får altid besked, før vi går i gang.</li>
-<li>Ændrer omfanget sig væsentligt, fx fordi der kommer flere bilag eller ansatte, kan vi justere den faste pris med 1 måneds varsel.</li>
-<li>Priserne kan reguleres én gang om året pr. 1. januar med mindst 1 måneds varsel.</li>
-<li>Alle priser er ekskl. moms. Udlæg, fx gebyrer til myndigheder, faktureres videre uden tillæg.
-</li></ul>
-<h2>5. Gebyr for kundekendskab (KYC)</h2>
-<p>Vi er omfattet af hvidvaskloven og skal derfor kende vores kunder. Til at dække det arbejde opkræver vi et gebyr for kundekendskab. Gebyret dækker almindelig identitetskontrol, kontrol af ejer- og kontrolstruktur, risikovurdering, dokumentation og løbende ajourføring.</p>
-<ul><li>Driftsselskab eller enkeltmandsvirksomhed: 500 kr. ekskl. moms pr. år.</li>
-<li>Passivt holdingselskab med samme ejerkreds, når kontrollen kan gennemføres sammen med et driftsselskab: 125 kr. ekskl. moms pr. år for hvert holdingselskab.</li>
-<li>Holdingselskaber, der ikke er tilknyttet et driftsselskab, aktive holdingselskaber og kunder med komplekse ejerforhold eller forhøjet risiko: fra 500 kr. ekskl. moms pr. år.</li>
-<li>Ekstraordinært arbejde og skærpet kundekendskab kan faktureres særskilt efter den gældende timepris. Så vidt muligt orienterer vi dig, før vi går i gang.
-</li></ul>
-<p>Gebyret faktureres, når samarbejdet indledes, og derefter hvert år den 1. januar. Det nedsættes ikke forholdsmæssigt, hvis samarbejdet begynder eller ophører i løbet af året. Du accepterer gebyret, når du indgår samarbejdsaftalen med os.</p>
-<p>Vi kan ændre gebyret med samme varsel som vores øvrige priser, jf. punkt 4.</p>
-<h2>6. Betaling</h2>
-<ul><li>Den faste månedlige pris faktureres kvartalsvis forud ved kvartalets start, så du får 4 fakturaer om året. Starter samarbejdet midt i et kvartal, faktureres de resterende måneder af kvartalet ved opstart.</li>
-<li>Arbejde uden for aftalen faktureres særskilt, når det er udført. Årsafslutningen faktureres ved aflevering, og opstartsgennemgangen ved opstart.</li>
-<li>Gebyret for kundekendskab faktureres, når samarbejdet indledes, og derefter hvert år den 1. januar.</li>
-<li>Betalingsfristen er 8 dage netto.</li>
-<li>Ved for sen betaling beregnes rykkergebyr og morarente efter renteloven. Er en betaling mere end 30 dage forsinket, kan vi efter skriftligt varsel stille arbejdet i bero. Vi er ikke ansvarlige for følgerne af, at arbejdet er stillet i bero.
-</li></ul>
-<h2>7. Hvidvask</h2>
-<p>Vi er omfattet af hvidvaskloven. Før vi går i gang, skal vi derfor have legitimation på virksomheden, ledelsen og de reelle ejere, og vi skal holde oplysningerne opdateret, så længe samarbejdet varer. Kundekendskabsproceduren er en forudsætning for, at samarbejdet kan etableres og fortsætte.</p>
-<p>Du er forpligtet til at give os de nødvendige oplysninger og til at give os besked, når der sker ændringer i ejerforhold, ledelse, aktivitet eller andre relevante forhold. Får vi ikke de nødvendige oplysninger, kan vi ikke påbegynde eller fortsætte samarbejdet. Vi kan være forpligtet til at underrette myndighederne uden at orientere dig.</p>
-<h2>8. Fortrolighed og persondata</h2>
-<p>Vi behandler alle oplysninger om dig og din virksomhed fortroligt, også efter at samarbejdet er ophørt, medmindre loven pålægger os at videregive dem.</p>
-<p>Når vi behandler personoplysninger på dine vegne, er vi databehandler. Forholdet reguleres i databehandleraftalen i <a href="#bilag-1">bilag 1</a>, som er en del af disse betingelser.</p>
-<p>Læs mere i vores <a href="/privatlivspolitik.html">privatlivspolitik</a>.</p>
-<h2>9. Ansvar</h2>
-<ul><li>Vi er ansvarlige for vores arbejde efter dansk rets almindelige regler med de begrænsninger, der står i dette punkt.</li>
-<li>Vi er ikke ansvarlige for fejl eller forsinkelser, der skyldes mangelfulde, forkerte eller for sent leverede oplysninger fra dig, eller fejl i tredjeparters systemer, fx regnskabsprogrammer, banker og offentlige systemer.</li>
-<li>Vi er ikke ansvarlige for indirekte tab, herunder driftstab, tabt fortjeneste og tab af data.</li>
-<li>Skatter, afgifter og moms, som du under alle omstændigheder skulle have betalt, er ikke et tab.</li>
-<li>Vores samlede ansvar er begrænset til det honorar, du har betalt til os i de 12 måneder før skaden.</li>
-<li>Opdager du en fejl, skal du give os besked hurtigst muligt og senest 3 måneder efter, at du har opdaget eller burde have opdaget den, så vi kan rette den.
-</li></ul>
-<h2>10. Opsigelse</h2>
-<ul><li>En løbende aftale kan opsiges af begge parter med 1 måneds varsel til udgangen af en måned.</li>
-<li>Ophører en løbende aftale midt i et kvartal, krediterer vi de forudbetalte måneder efter ophøret.</li>
-<li>Vi kan ophæve aftalen uden varsel ved væsentlig misligholdelse, fx manglende betaling efter rykker, eller hvis vi ikke kan opfylde kravene i hvidvaskloven.</li>
-<li>Ved ophør afslutter vi igangværende arbejde efter aftale med dig. Påbegyndt arbejde, herunder årsafslutning, afregnes for den del, der er udført.</li>
-<li>Din bogføring ligger i dit eget regnskabsprogram. Ved ophør fjerner vi vores adgange og udleverer det materiale, vi har modtaget fra dig, hvis du ønsker det.
-</li></ul>
-<h2>11. Ændring af betingelserne</h2>
-<p>Vi kan ændre betingelserne med mindst 1 måneds varsel. Den gældende version står altid på hjemmesiden.</p>
-<h2>12. Lovvalg og tvister</h2>
-<p>Aftalen er underlagt dansk ret. Uenigheder søges løst i mindelighed. Lykkes det ikke, afgøres sagen ved Retten i Aarhus som første instans.</p>
-
-<section class="bilag" id="bilag-1" aria-labelledby="bilag-1-titel">
-<h2 id="bilag-1-titel" style="margin: 0; font-size: clamp(28px, 3.4vw, 36px); letter-spacing: -0.035em">Bilag 1: Databehandleraftale</h2>
-<p style="margin: 14px 0 0; font-size: 15px; color: #5B6970">Del af forretningsbetingelserne, version 3 · gælder fra 1. januar 2027</p>
-<h3>B1. Parter og baggrund</h3>
-<p>Aftalen gælder mellem dig som kunde (dataansvarlig) og Helbo Regnskab ApS, CVR 45320480 (databehandler). Den opfylder kravene i databeskyttelsesforordningens artikel 28 og gælder, når vi behandler personoplysninger på dine vegne som led i de ydelser, der står i din opgavebekræftelse. Aftalen gælder, så længe vi behandler personoplysninger for dig, og ophører derefter automatisk.</p>
-<h3>B2. Behandlingen</h3>
-<ul><li><strong>Formål:</strong> bogføring, bankafstemning, moms, løn, indberetninger til myndigheder, årsrapport og skatteregnskab.</li>
-<li><strong>Registrerede:</strong> dine ansatte, kunder, leverandører, ejere, ledelse og kontaktpersoner.</li>
-<li><strong>Oplysninger:</strong> navn, adresse og kontaktoplysninger; CPR-nummer; løn, pension, skatteoplysninger og bankkonto; oplysninger om fravær, som kan omfatte sygdom (helbredsoplysninger); oplysninger om køb, salg og betalinger, der fremgår af bilag og kontoudtog.</li></ul>
-<h3>B3. Instruks</h3>
-<p>Vi behandler kun personoplysninger efter din dokumenterede instruks. Instruksen er forretningsbetingelserne, din opgavebekræftelse og de konkrete opgaver, du beder os om. Vi giver dig straks besked, hvis vi mener, at en instruks strider mod databeskyttelsesreglerne. Kræver lovgivningen, at vi behandler oplysninger på anden måde, giver vi dig besked, medmindre loven forbyder det.</p>
-<h3>B4. Fortrolighed og sikkerhed</h3>
-<p>Kun personer, der skal bruge oplysningerne i arbejdet, har adgang til dem, og de har tavshedspligt. Vi træffer passende tekniske og organisatoriske foranstaltninger efter artikel 32, herunder personligt login med totrinsbekræftelse, hvor systemet tilbyder det, krypterede forbindelser, adgang efter behov og sikker opbevaring af dokumenter.</p>
-<h3>B5. Underdatabehandlere</h3>
-<p>Du giver os en generel tilladelse til at bruge underdatabehandlere. De underdatabehandlere, vi bruger i dag, står i listen nedenfor. Vi pålægger dem de samme databeskyttelsesforpligtelser som i denne aftale og står inde for deres behandling. Vil vi tilføje eller udskifte en underdatabehandler, giver vi dig besked mindst 30 dage før. Du kan gøre indsigelse, og kan vi ikke finde en løsning, kan du opsige aftalen.</p>
-<div class="tbl"><table>
-<thead><tr><th scope="col">Underdatabehandler</th><th scope="col">Hvad de gør</th><th scope="col">Hvor</th></tr></thead>
+<article class="doc" style="max-width: 816px; margin: 0 auto; border-radius: 28px; background: #FFFFFF; box-shadow: var(--sh-2); padding: clamp(28px, 6vw, 56px)">
+<h1 class="doc-h1">Generelle forretningsbetingelser</h1>
+<p class="doc-meta">Helbo Regnskab ApS, CVR-nr. 45320480<br>Version 3, gældende fra 1. januar 2027</p>
+<p class="doc-pdf"><a href="/forretningsbetingelser.pdf" download>Hent som PDF</a></p>
+<h2 class="doc-sec"><span class="n">1</span><span>Anvendelse</span></h2>
+<div class="doc-p"><span class="n">1.1</span><p>Disse forretningsbetingelser gælder for alle ydelser, som Helbo Regnskab ApS, CVR-nr. 45320480 ("Helbo Regnskab"), leverer til sine kunder ("Kunden"), medmindre andet er aftalt skriftligt.</p></div>
+<div class="doc-p"><span class="n">1.2</span><p>Ydelsens indhold og omfang fremgår af det tilbud eller den opgavebekræftelse, som Kunden har accepteret ("Opgavebekræftelsen"). Opgavebekræftelsen og disse forretningsbetingelser, herunder databehandleraftalen i bilag 1, udgør tilsammen aftalen mellem parterne ("Aftalen"). Ved uoverensstemmelse går Opgavebekræftelsen forud for forretningsbetingelserne.</p></div>
+<div class="doc-p"><span class="n">1.3</span><p>Helbo Regnskab leverer ydelser til erhvervsdrivende, foreninger og privatpersoner. Er Kunden forbruger, gælder forretningsbetingelserne kun i det omfang, de ikke strider mod ufravigelige regler i forbrugerlovgivningen. Over for forbrugere oplyses priser inkl. moms. Indgås Aftalen online, pr. e-mail eller telefon, har forbrugeren 14 dages fortrydelsesret efter forbrugeraftaleloven. Har forbrugeren bedt Helbo Regnskab påbegynde arbejdet inden fortrydelsesfristens udløb, betales der for det arbejde, der allerede er udført. Begrænsningerne i pkt. 9 og værnetingsreglen i pkt. 12 gælder ikke, hvor loven giver forbrugeren bedre rettigheder.</p></div>
+<div class="doc-p"><span class="n">1.4</span><p>Ved accept af et tilbud eller en Opgavebekræftelse bekræfter Kunden at have modtaget og accepteret disse forretningsbetingelser, herunder gebyret for kundekendskab i pkt. 5 og databehandleraftalen i bilag 1.</p></div>
+<h2 class="doc-sec"><span class="n">2</span><span>Ydelsen</span></h2>
+<div class="doc-p"><span class="n">2.1</span><p>Ydelsen består typisk af løbende bogføring, bankafstemning, moms, løn, afstemning af skattekontoen, årsrapport og skatteregnskab som nærmere beskrevet i Opgavebekræftelsen ("Ydelsen").</p></div>
+<div class="doc-p"><span class="n">2.2</span><p>En løbende aftale omfatter et kvartalsvist opfølgningsmøde på op til 30 minutter online eller pr. telefon, hvor Kundens regnskab gennemgås, samt løbende kommunikation pr. telefon og e-mail om bogføringen. Længere eller fysiske møder og større rådgivningsopgaver afregnes efter pkt. 4.</p></div>
+<div class="doc-p"><span class="n">2.3</span><p>Helbo Regnskab udfører ikke revision og afgiver ikke erklæringer med sikkerhed (revisorerklæringer). Har Kunden behov herfor, henviser Helbo Regnskab til en revisor.</p></div>
+<div class="doc-p"><span class="n">2.4</span><p>Helbo Regnskab kan anvende underleverandører, herunder andre bogholdere, til dele af Ydelsen. Underleverandører er underlagt samme fortrolighed som Helbo Regnskab, og Helbo Regnskab står inde for deres arbejde.</p></div>
+<div class="doc-p"><span class="n">2.5</span><p>Helbo Regnskab anvender digitale værktøjer, herunder AI-værktøjer, i arbejdet. Alt arbejde kontrolleres af Helbo Regnskab, som står inde for resultatet.</p></div>
+<h2 class="doc-sec"><span class="n">3</span><span>Kundens forpligtelser</span></h2>
+<div class="doc-p"><span class="n">3.1</span><p>Kunden har ansvaret for virksomhedens bogføring, regnskab og indberetninger, også når opgaverne er overladt til Helbo Regnskab. Kunden godkender momsangivelser, årsrapporter og skatteregnskaber, inden de indberettes.</p></div>
+<div class="doc-p"><span class="n">3.2</span><p>Kunden sikrer, at bilag og oplysninger er korrekte og fuldstændige og stilles til rådighed rettidigt, dvs. løbende bilag senest den 10. i den efterfølgende måned og materiale til årsafslutningen senest 2 måneder efter regnskabsårets udløb.</p></div>
+<div class="doc-p"><span class="n">3.3</span><p>Kunden giver Helbo Regnskab de adgange, som opgaven kræver, herunder til Kundens regnskabsprogram, læseadgang til banken samt rettigheder i MitID Erhverv og TastSelv Erhverv.</p></div>
+<div class="doc-p"><span class="n">3.4</span><p>Kunden underretter Helbo Regnskab om ændrede forhold, f.eks. nye ansatte, nye aktiviteter, lån eller ændrede ejerforhold.</p></div>
+<div class="doc-p"><span class="n">3.5</span><p>Leveres materiale for sent, bestræber Helbo Regnskab sig på at overholde gældende frister, men kan ikke garantere det. Ekstra arbejde som følge af forsinket eller mangelfuldt materiale afregnes efter pkt. 4.</p></div>
+<h2 class="doc-sec"><span class="n">4</span><span>Priser</span></h2>
+<div class="doc-p"><span class="n">4.1</span><p>En løbende aftale afregnes til en fast månedlig pris, som fastsættes på grundlag af et tidsestimat efter opstartsgennemgangen og fremgår af Opgavebekræftelsen.</p></div>
+<div class="doc-p"><span class="n">4.2</span><p>Årsafslutningen afregnes til en fast pris pr. år, som fastsættes efter opgavens omfang, f.eks. antal posteringer, selskaber og særlige forhold, og fremgår af Opgavebekræftelsen. Prisen omfatter indberetning til Erhvervsstyrelsen og Skattestyrelsen som beskrevet i Opgavebekræftelsen.</p></div>
+<div class="doc-p"><span class="n">4.3</span><p>Opstartsgennemgangen afregnes som et engangsbeløb.</p></div>
+<div class="doc-p"><span class="n">4.4</span><p>Gebyret for kundekendskab fremgår af pkt. 5.</p></div>
+<div class="doc-p"><span class="n">4.5</span><p>Arbejde uden for Aftalen, f.eks. oprydning, bagudbogføring, rådgivning og sager med Skattestyrelsen, afregnes efter medgået tid til den gældende timepris, p.t. 800 kr. ekskl. moms. Kunden orienteres, inden arbejdet påbegyndes.</p></div>
+<div class="doc-p"><span class="n">4.6</span><p>Ændres opgavens omfang væsentligt, f.eks. som følge af flere bilag eller ansatte, kan Helbo Regnskab regulere den faste pris med 1 måneds varsel.</p></div>
+<div class="doc-p"><span class="n">4.7</span><p>Priserne kan reguleres én gang årligt pr. 1. januar med mindst 1 måneds varsel.</p></div>
+<div class="doc-p"><span class="n">4.8</span><p>Alle priser er ekskl. moms. Udlæg, f.eks. gebyrer til myndigheder, viderefaktureres uden tillæg.</p></div>
+<h2 class="doc-sec"><span class="n">5</span><span>Gebyr for kundekendskab (KYC)</span></h2>
+<div class="doc-p"><span class="n">5.1</span><p>Helbo Regnskab er omfattet af hvidvaskloven og skal derfor kende sine kunder. Til dækning heraf opkræves et gebyr for kundekendskab, som omfatter almindelig identitetskontrol, kontrol af ejer- og kontrolstruktur, risikovurdering, dokumentation og løbende ajourføring.</p></div>
+<div class="doc-p"><span class="n">5.2</span><p>Gebyret udgør pr. år:</p></div>
+<div class="doc-p doc-sub"><span class="n">a)</span><p>for driftsselskaber og enkeltmandsvirksomheder: 500 kr. ekskl. moms,</p></div>
+<div class="doc-p doc-sub"><span class="n">b)</span><p>for passive holdingselskaber med samme ejerkreds, når kontrollen kan gennemføres sammen med et driftsselskab: 125 kr. ekskl. moms pr. holdingselskab, og</p></div>
+<div class="doc-p doc-sub"><span class="n">c)</span><p>for holdingselskaber, der ikke er tilknyttet et driftsselskab, aktive holdingselskaber og kunder med komplekse ejerforhold eller forhøjet risiko: fra 500 kr. ekskl. moms.</p></div>
+<div class="doc-p"><span class="n">5.3</span><p>Ekstraordinært arbejde og skærpet kundekendskab kan faktureres særskilt efter den gældende timepris. Kunden orienteres så vidt muligt, inden arbejdet påbegyndes.</p></div>
+<div class="doc-p"><span class="n">5.4</span><p>Gebyret faktureres ved samarbejdets indgåelse og herefter hvert år den 1. januar. Gebyret nedsættes ikke forholdsmæssigt, hvis samarbejdet begynder eller ophører i løbet af året. Kunden accepterer gebyret ved indgåelse af Aftalen.</p></div>
+<div class="doc-p"><span class="n">5.5</span><p>Gebyret kan ændres med samme varsel som de øvrige priser, jf. pkt. 4.7.</p></div>
+<h2 class="doc-sec"><span class="n">6</span><span>Betaling</span></h2>
+<div class="doc-p"><span class="n">6.1</span><p>Den faste månedlige pris faktureres kvartalsvis forud ved kvartalets begyndelse. Påbegyndes samarbejdet i løbet af et kvartal, faktureres de resterende måneder af kvartalet ved opstart.</p></div>
+<div class="doc-p"><span class="n">6.2</span><p>Arbejde uden for Aftalen faktureres, når det er udført. Årsafslutningen faktureres ved aflevering og opstartsgennemgangen ved opstart.</p></div>
+<div class="doc-p"><span class="n">6.3</span><p>Gebyret for kundekendskab faktureres som anført i pkt. 5.4.</p></div>
+<div class="doc-p"><span class="n">6.4</span><p>Betalingsfristen er 8 dage netto.</p></div>
+<div class="doc-p"><span class="n">6.5</span><p>Ved forsinket betaling beregnes rykkergebyr og morarente efter renteloven. Er en betaling mere end 30 dage forsinket, kan Helbo Regnskab efter skriftligt varsel stille arbejdet i bero. Helbo Regnskab er ikke ansvarlig for følgerne heraf.</p></div>
+<h2 class="doc-sec"><span class="n">7</span><span>Hvidvask</span></h2>
+<div class="doc-p"><span class="n">7.1</span><p>Helbo Regnskab skal efter hvidvaskloven inden samarbejdets påbegyndelse indhente legitimation på virksomheden, ledelsen og de reelle ejere og holde oplysningerne ajourført, så længe samarbejdet består. Kundekendskabsproceduren er en forudsætning for, at samarbejdet kan etableres og fortsætte.</p></div>
+<div class="doc-p"><span class="n">7.2</span><p>Kunden er forpligtet til at give de nødvendige oplysninger og til at underrette Helbo Regnskab om ændringer i ejerforhold, ledelse, aktivitet eller andre relevante forhold. Modtager Helbo Regnskab ikke de nødvendige oplysninger, kan samarbejdet ikke påbegyndes eller fortsættes.</p></div>
+<div class="doc-p"><span class="n">7.3</span><p>Helbo Regnskab kan være forpligtet til at underrette myndighederne uden at orientere Kunden.</p></div>
+<h2 class="doc-sec"><span class="n">8</span><span>Fortrolighed og persondata</span></h2>
+<div class="doc-p"><span class="n">8.1</span><p>Helbo Regnskab behandler alle oplysninger om Kunden fortroligt, også efter samarbejdets ophør, medmindre lovgivningen pålægger Helbo Regnskab at videregive dem.</p></div>
+<div class="doc-p"><span class="n">8.2</span><p>Når Helbo Regnskab behandler personoplysninger på Kundens vegne, er Helbo Regnskab databehandler. Forholdet reguleres af databehandleraftalen i bilag 1, som er en del af disse forretningsbetingelser.</p></div>
+<div class="doc-p"><span class="n">8.3</span><p>Helbo Regnskabs behandling af personoplysninger som dataansvarlig er beskrevet i <a href="/privatlivspolitik.html">privatlivspolitikken</a> på helboregnskab.dk.</p></div>
+<h2 class="doc-sec"><span class="n">9</span><span>Ansvar</span></h2>
+<div class="doc-p"><span class="n">9.1</span><p>Helbo Regnskab er ansvarlig for sit arbejde efter dansk rets almindelige regler med de begrænsninger, der følger af dette punkt.</p></div>
+<div class="doc-p"><span class="n">9.2</span><p>Helbo Regnskab er ikke ansvarlig for fejl eller forsinkelser, der skyldes mangelfulde, forkerte eller for sent leverede oplysninger fra Kunden, eller fejl i tredjeparters systemer, f.eks. regnskabsprogrammer, banker og offentlige systemer.</p></div>
+<div class="doc-p"><span class="n">9.3</span><p>Helbo Regnskab er ikke ansvarlig for indirekte tab, herunder driftstab, tabt fortjeneste og tab af data.</p></div>
+<div class="doc-p"><span class="n">9.4</span><p>Skatter, afgifter og moms, som Kunden under alle omstændigheder skulle have betalt, udgør ikke et tab.</p></div>
+<div class="doc-p"><span class="n">9.5</span><p>Helbo Regnskabs samlede ansvar er begrænset til det honorar, Kunden har betalt til Helbo Regnskab i de 12 måneder forud for skadens indtræden.</p></div>
+<div class="doc-p"><span class="n">9.6</span><p>Kunden skal give Helbo Regnskab meddelelse om fejl hurtigst muligt og senest 3 måneder efter, at Kunden har opdaget eller burde have opdaget fejlen, så fejlen kan rettes.</p></div>
+<h2 class="doc-sec"><span class="n">10</span><span>Opsigelse og ophør</span></h2>
+<div class="doc-p"><span class="n">10.1</span><p>En løbende aftale kan opsiges af begge parter med 1 måneds varsel til udgangen af en måned.</p></div>
+<div class="doc-p"><span class="n">10.2</span><p>Ophører en løbende aftale i løbet af et kvartal, krediteres forudbetalte måneder efter ophøret.</p></div>
+<div class="doc-p"><span class="n">10.3</span><p>Helbo Regnskab kan ophæve Aftalen uden varsel ved Kundens væsentlige misligholdelse, f.eks. manglende betaling efter rykker, eller hvis kravene i hvidvaskloven ikke kan opfyldes.</p></div>
+<div class="doc-p"><span class="n">10.4</span><p>Ved ophør afsluttes igangværende arbejde efter aftale med Kunden. Påbegyndt arbejde, herunder årsafslutning, afregnes for den udførte del.</p></div>
+<div class="doc-p"><span class="n">10.5</span><p>Kundens bogføring ligger i Kundens eget regnskabsprogram. Ved ophør fjerner Helbo Regnskab sine adgange og udleverer på anmodning det materiale, som Helbo Regnskab har modtaget fra Kunden.</p></div>
+<h2 class="doc-sec"><span class="n">11</span><span>Ændring af forretningsbetingelserne</span></h2>
+<div class="doc-p"><span class="n">11.1</span><p>Helbo Regnskab kan ændre forretningsbetingelserne med mindst 1 måneds varsel. Den gældende version er tilgængelig på helboregnskab.dk.</p></div>
+<h2 class="doc-sec"><span class="n">12</span><span>Lovvalg og værneting</span></h2>
+<div class="doc-p"><span class="n">12.1</span><p>Aftalen er underlagt dansk ret.</p></div>
+<div class="doc-p"><span class="n">12.2</span><p>Uenighed søges løst i mindelighed. Lykkes det ikke, afgøres tvisten ved Retten i Aarhus som første instans.</p></div>
+<section class="doc-bilag" id="bilag-1" aria-labelledby="bilag-1-titel">
+<h2 class="doc-h1" id="bilag-1-titel">Bilag 1: Databehandleraftale</h2>
+<p class="doc-meta">Bilag til Generelle forretningsbetingelser, version 3, gældende fra 1. januar 2027</p>
+<h3 class="doc-sec"><span class="n">1</span><span>Parter og baggrund</span></h3>
+<div class="doc-p"><span class="n">1.1</span><p>Denne databehandleraftale indgås mellem Kunden som dataansvarlig og Helbo Regnskab som databehandler og opfylder kravene i databeskyttelsesforordningens artikel 28.</p></div>
+<div class="doc-p"><span class="n">1.2</span><p>Databehandleraftalen gælder, når Helbo Regnskab behandler personoplysninger på Kundens vegne som led i Ydelsen. Den gælder, så længe Helbo Regnskab behandler personoplysninger for Kunden, og ophører herefter uden særskilt opsigelse.</p></div>
+<h3 class="doc-sec"><span class="n">2</span><span>Behandlingen</span></h3>
+<div class="doc-p"><span class="n">2.1</span><p>Formålet med behandlingen er bogføring, bankafstemning, moms, løn, indberetninger til myndigheder, årsrapport og skatteregnskab.</p></div>
+<div class="doc-p"><span class="n">2.2</span><p>De registrerede er Kundens ansatte, kunder, leverandører, ejere, ledelse og kontaktpersoner.</p></div>
+<div class="doc-p"><span class="n">2.3</span><p>Behandlingen omfatter navn, adresse og kontaktoplysninger, CPR-nummer, løn, pension, skatteoplysninger og bankkonto, oplysninger om fravær, som kan omfatte sygdom (helbredsoplysninger), samt oplysninger om køb, salg og betalinger, der fremgår af bilag og kontoudtog.</p></div>
+<h3 class="doc-sec"><span class="n">3</span><span>Instruks</span></h3>
+<div class="doc-p"><span class="n">3.1</span><p>Helbo Regnskab behandler alene personoplysninger efter Kundens dokumenterede instruks. Instruksen består af forretningsbetingelserne, Opgavebekræftelsen og de konkrete opgaver, Kunden anmoder om.</p></div>
+<div class="doc-p"><span class="n">3.2</span><p>Helbo Regnskab underretter straks Kunden, hvis en instruks efter Helbo Regnskabs vurdering er i strid med databeskyttelsesreglerne. Kræver lovgivningen, at Helbo Regnskab behandler oplysningerne på anden måde, underrettes Kunden herom, medmindre lovgivningen forbyder det.</p></div>
+<h3 class="doc-sec"><span class="n">4</span><span>Fortrolighed og sikkerhed</span></h3>
+<div class="doc-p"><span class="n">4.1</span><p>Alene personer, der har behov for oplysningerne i arbejdet, har adgang til dem, og de er underlagt tavshedspligt.</p></div>
+<div class="doc-p"><span class="n">4.2</span><p>Helbo Regnskab træffer passende tekniske og organisatoriske foranstaltninger efter artikel 32, herunder personligt login med totrinsbekræftelse, hvor systemet understøtter det, krypterede forbindelser, adgangsstyring efter behov og sikker opbevaring af dokumenter.</p></div>
+<h3 class="doc-sec"><span class="n">5</span><span>Underdatabehandlere</span></h3>
+<div class="doc-p"><span class="n">5.1</span><p>Kunden giver Helbo Regnskab generel tilladelse til at anvende underdatabehandlere. Helbo Regnskab pålægger underdatabehandlere de samme databeskyttelsesforpligtelser som i denne databehandleraftale og står inde for deres behandling.</p></div>
+<div class="doc-p"><span class="n">5.2</span><p>Helbo Regnskab anvender på tidspunktet for denne versions ikrafttræden følgende underdatabehandlere:</p></div>
+<div class="doc-tbl"><table>
+<thead><tr><th scope="col">Underdatabehandler</th><th scope="col">Opgave</th><th scope="col">Placering</th></tr></thead>
 <tbody>
 <tr><td>Simply.com</td><td>E-mail</td><td>EU</td></tr>
-<tr><td>Anthropic (Claude)</td><td>AI-værktøj, der hjælper i arbejdet</td><td>USA</td></tr>
+<tr><td>Anthropic (Claude)</td><td>AI-værktøj, der anvendes i arbejdet</td><td>USA</td></tr>
 </tbody></table></div>
-<p>Regnskabs- og lønprogrammer, som du selv har en aftale med, fx Dinero, e-conomic og Salary, er dine egne databehandlere og ikke vores underdatabehandlere.</p>
-<h3>B6. Overførsel uden for EU/EØS</h3>
-<p>Vi overfører kun personoplysninger til lande uden for EU/EØS på et lovligt grundlag, typisk EU-Kommissionens standardkontraktbestemmelser eller EU-U.S. Data Privacy Framework.</p>
-<h3>B7. Bistand og brud på persondatasikkerheden</h3>
-<p>Vi hjælper dig, så vidt det er muligt, med at besvare anmodninger fra de registrerede og med at overholde dine pligter efter artikel 32 til 36. Opdager vi et brud på persondatasikkerheden, giver vi dig besked uden unødig forsinkelse og så vidt muligt senest 48 timer efter, at vi er blevet opmærksomme på det, så du kan nå at anmelde det til Datatilsynet inden for 72 timer.</p>
-<h3>B8. Dokumentation og tilsyn</h3>
-<p>Vi giver dig de oplysninger, der er nødvendige for at vise, at vi overholder denne aftale, og vi giver mulighed for tilsyn efter aftale. Tilsyn, der går ud over en skriftlig redegørelse, afregnes efter medgået tid.</p>
-<h3>B9. Ophør</h3>
-<p>Når samarbejdet ophører, sletter vi de personoplysninger, vi behandler på dine vegne, eller udleverer dem til dig, hvis du ønsker det. Din bogføring ligger i dit eget regnskabsprogram. Kopier i vores arbejdspapirer opbevarer vi kun, så længe det er nødvendigt for at dokumentere vores arbejde, dog højst 5 år, eller så længe loven kræver det.</p>
+<div class="doc-p"><span class="n">5.3</span><p>Helbo Regnskab giver Kunden meddelelse mindst 30 dage før tilføjelse eller udskiftning af en underdatabehandler. Kunden kan gøre indsigelse, og kan parterne ikke finde en løsning, kan Kunden opsige Aftalen.</p></div>
+<div class="doc-p"><span class="n">5.4</span><p>Regnskabs- og lønprogrammer, som Kunden anvender, f.eks. Dinero, e-conomic, Billy og Salary, er Kundens egne databehandlere og ikke Helbo Regnskabs underdatabehandlere. Opretter Helbo Regnskab undtagelsesvis et abonnement i eget navn til brug for Kunden, fremgår det af Opgavebekræftelsen.</p></div>
+<h3 class="doc-sec"><span class="n">6</span><span>Overførsel til tredjelande</span></h3>
+<div class="doc-p"><span class="n">6.1</span><p>Personoplysninger overføres alene til lande uden for EU/EØS på et lovligt overførselsgrundlag, typisk EU-Kommissionens standardkontraktbestemmelser eller EU-U.S. Data Privacy Framework.</p></div>
+<h3 class="doc-sec"><span class="n">7</span><span>Bistand og brud på persondatasikkerheden</span></h3>
+<div class="doc-p"><span class="n">7.1</span><p>Helbo Regnskab bistår så vidt muligt Kunden med at besvare anmodninger fra de registrerede og med at overholde Kundens forpligtelser efter artikel 32-36.</p></div>
+<div class="doc-p"><span class="n">7.2</span><p>Helbo Regnskab underretter Kunden uden unødig forsinkelse og så vidt muligt senest 48 timer efter at være blevet bekendt med et brud på persondatasikkerheden, så Kunden kan anmelde bruddet til Datatilsynet inden for 72 timer.</p></div>
+<h3 class="doc-sec"><span class="n">8</span><span>Dokumentation og tilsyn</span></h3>
+<div class="doc-p"><span class="n">8.1</span><p>Helbo Regnskab stiller de oplysninger til rådighed for Kunden, som er nødvendige for at påvise overholdelsen af denne databehandleraftale, og giver mulighed for tilsyn efter aftale. Tilsyn ud over en skriftlig redegørelse afregnes efter medgået tid.</p></div>
+<h3 class="doc-sec"><span class="n">9</span><span>Ophør</span></h3>
+<div class="doc-p"><span class="n">9.1</span><p>Ved samarbejdets ophør sletter Helbo Regnskab de personoplysninger, der behandles på Kundens vegne, eller udleverer dem til Kunden efter Kundens valg. Kundens bogføring ligger i Kundens eget regnskabsprogram.</p></div>
+<div class="doc-p"><span class="n">9.2</span><p>Kopier i Helbo Regnskabs arbejdspapirer opbevares alene, så længe det er nødvendigt for at dokumentere arbejdet, dog højst 5 år, medmindre lovgivningen kræver længere opbevaring.</p></div>
+<h3 class="doc-sec"><span class="n"></span><span>Versionsoversigt</span></h3>
+<div class="doc-tbl"><table>
+<thead><tr><th scope="col">Version</th><th scope="col">Gældende fra</th><th scope="col">Væsentlige ændringer</th></tr></thead>
+<tbody>
+<tr><td>3</td><td>1. januar 2027</td><td>Kvartalsvist opfølgningsmøde (pkt. 2.2), underleverandører (pkt. 2.4), gebyr for kundekendskab (pkt. 5), kvartalsvis fakturering forud (pkt. 6.1), kreditering ved ophør i løbet af et kvartal (pkt. 10.2) og databehandleraftale (bilag 1).</td></tr>
+</tbody></table></div>
 </section>
 </article>
 </main>
